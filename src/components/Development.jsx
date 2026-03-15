@@ -1,15 +1,20 @@
+import Reveal from "./Reveal";
+
 function Development() {
   return (
     <section className="py-24 px-6 md:px-24" id="projets">
-      <div className="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+      <Reveal>
+        <div className="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
         <div className="max-w-2xl space-y-4">
           <span className="text-ocre font-bold tracking-widest uppercase text-sm">Avenir &amp; Progrès</span>
           <h2 className="text-4xl md:text-5xl font-serif">Construire demain ensemble</h2>
           <p className="text-slate-500 dark:text-slate-400">Lolobo se modernise tout en préservant son héritage. Découvrez nos projets d'infrastructure pour la communauté.</p>
         </div>
         <button className="bg-primary/10 text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-full font-bold transition-all">Soutenir un projet</button>
-      </div>
-      <div className="grid md:grid-cols-3 gap-8">
+        </div>
+      </Reveal>
+      <Reveal>
+        <div className="grid md:grid-cols-3 gap-8">
         <div className="bg-white dark:bg-background-dark/80 p-8 rounded-3xl border border-primary/5 hover:border-primary/20 transition-all group">
           <div className="size-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
             <span className="material-symbols-outlined">water_drop</span>
@@ -43,8 +48,10 @@ function Development() {
           </div>
           <p className="mt-2 text-xs font-bold text-slate-500">En étude</p>
         </div>
-      </div>
-      <div className="py-24 px-6">
+        </div>
+      </Reveal>
+      <Reveal>
+        <div className="py-24 px-6">
         <div className="max-w-7xl mx-auto relative rounded-[3rem] overflow-hidden bg-primary p-12 md:p-24 text-center">
           <div className="absolute inset-0 opacity-20 bg-cover bg-center mix-blend-overlay" data-alt="Distant silhouette of village houses at dawn" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWlyOPPS1KWSKPD-UXIoFS4mdgoAwOmkHspKgnJtWKuYCb5UkiOSsbVkQTec-_WMI3u9evfA5-DzstYqOmZNfUnY2xbzKHl7yE_RSISgn7ob0XHCJZjeg_glqvz_DuX65kVrefjtxboC3p7mhT6r7JcpJjaNReje9V-aIG323dTHsX9VwEDVaR2seTPPWZS2qIefDeUfZWuQNo0V8A0PcKzTbb9Ofj85KDCCyVo_6oN3Bj97Uf8UC0pces5w6rjQ031f6H8_6og33Q')"}}></div>
           <div className="relative z-10 space-y-8 max-w-2xl mx-auto">
@@ -56,7 +63,8 @@ function Development() {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      </Reveal>
     </section>
   );
 }

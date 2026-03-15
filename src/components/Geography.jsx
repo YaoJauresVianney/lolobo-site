@@ -1,7 +1,10 @@
+import Reveal from "./Reveal";
+
 function Geography() {
   return (
     <section className="py-24 bg-primary text-white overflow-hidden" id="geographie">
-      <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-12 items-center">
+      <Reveal>
+        <div className="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-12 items-center">
         <div className="lg:col-span-1 space-y-6">
           <h2 className="text-4xl font-serif italic">Le Cœur du Gbêkê</h2>
           <p className="text-white/70 leading-relaxed">Situé au carrefour des routes ancestrales de la région de Gbêkê, Lolobo jouit d'une position stratégique au centre de la Côte d'Ivoire. Un écrin de verdure où la savane rencontre la forêt.</p>
@@ -33,7 +36,8 @@ function Geography() {
             </div>
           </div>
         </div>
-      </div>
+        </div>
+      </Reveal>
     </section>
   );
 }
