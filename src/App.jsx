@@ -1,3 +1,4 @@
+import Loader from "./components/Loader"
 import Navbar from "./components/Navbar"
 import Hero from "./components/Hero"
 import History from "./components/History"
@@ -10,6 +11,7 @@ import Footer from "./components/Footer"
 function App() {
   return (
     <>
+      <Loader />
       <Navbar />
       <Hero />
       <History />
