@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="fr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lolobo – L'âme de la terre Baoulé</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;700;900&amp;family=Playfair+Display:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1f4d39",
+                        "background-light": "#f6f8f7",
+                        "background-dark": "#151d1a",
+                        "ocre": "#c68a4b",
+                        "sand": "#e5d3b3",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "serif": ["Playfair Display", "serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.5rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-500">
+<!-- Top Navigation -->
+<nav class="fixed top-0 left-0 w-full z-50 flex items-center justify-between px-6 md:px-12 py-6 bg-gradient-to-b from-background-dark/80 to-transparent backdrop-blur-sm">
+<div class="flex items-center gap-3">
+<div class="size-8 text-primary">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-white uppercase">Lolobo</h1>
+</div>
+<div class="hidden md:flex items-center gap-10">
+<a class="text-sm font-medium text-white/80 hover:text-white transition-colors" href="#histoire">Histoire</a>
+<a class="text-sm font-medium text-white/80 hover:text-white transition-colors" href="#geographie">Géographie</a>
+<a class="text-sm font-medium text-white/80 hover:text-white transition-colors" href="#culture">Culture</a>
+<a class="text-sm font-medium text-white/80 hover:text-white transition-colors" href="#projets">Projets</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2 rounded-full text-sm font-bold transition-all transform hover:scale-105">
+                Visiter
+            </button>
+<span class="material-symbols-outlined text-white cursor-pointer md:hidden">menu</span>
+</div>
+</nav>
+<!-- 1. Full-screen Hero -->
+<section class="relative h-screen w-full flex flex-col items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<div class="absolute inset-0 bg-black/40 z-10"></div>
+<div class="w-full h-full bg-cover bg-center transition-transform duration-[10s] hover:scale-110" data-alt="Panoramic view of a traditional African village at sunset" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC564e6ciPr8lFy9jfJTnj9GTVMQPjKB2a6zZSAWjmQpyr_YK9NVz0HMrZaoFbg8W6i2pEE9kviodyjBdf3GTc6LsXjd071LkLippdPEF1DteRMUCVFlMmYtGGMOj-Czx4bQax66iNhxLdg-8-tNlhwEQMQvmLIPBu-sE9OhsI_Wpuv4lwqNH6Vazn2jWHOHJPnj0KdfnbMZijilq9KQ70vrZr1-1-piRXTl2b9buFY64cokuOLKWOmpbAU0QUCpyRBEWk4FElfxe9Z');">
+</div>
+</div>
+<div class="relative z-20 text-center px-4 max-w-5xl">
+<p class="text-ocre font-serif italic text-lg md:text-2xl mb-4 opacity-90">Bienvenue au cœur du pays Baoulé</p>
+<h1 class="text-5xl md:text-8xl font-serif text-white leading-tight mb-8">
+                L'âme de la terre <br/><span class="italic">ancestrale</span>
+</h1>
+<div class="flex flex-col md:flex-row items-center justify-center gap-6">
+<button class="bg-white text-background-dark px-10 py-4 rounded-full font-bold text-lg hover:bg-sand transition-colors">Explorer Lolobo</button>
+<button class="border border-white/30 text-white px-10 py-4 rounded-full font-bold text-lg backdrop-blur-md hover:bg-white/10 transition-colors">Notre Récit</button>
+</div>
+</div>
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 flex flex-col items-center gap-2 opacity-60">
+<span class="text-xs text-white uppercase tracking-[0.3em]">Défiler pour explorer</span>
+<div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+</div>
+</section>
+<!-- 2. Split-screen History -->
+<section class="py-24 px-6 md:px-24 bg-background-light dark:bg-background-dark grid md:grid-cols-2 gap-16 items-center min-h-screen" id="histoire">
+<div class="space-y-8 order-2 md:order-1">
+<span class="text-primary font-bold tracking-widest uppercase text-sm">Origines &amp; Racines</span>
+<h2 class="text-4xl md:text-6xl font-serif leading-tight">Une épopée gravée dans le temps</h2>
+<div class="space-y-6 text-slate-600 dark:text-slate-400 text-lg leading-relaxed font-light">
+<p>Depuis des siècles, Lolobo se dresse comme la sentinelle des traditions Baoulé. Chaque arbre, chaque sentier de terre ocre murmure les secrets de ceux qui nous ont précédés.</p>
+<p>L'histoire de notre village est celle d'une résilience joyeuse, d'une harmonie parfaite entre l'homme et la nature tropicale qui l'entoure. C'est ici que l'artisanat rencontre la poésie du quotidien.</p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold group" href="#">
+                Découvrir nos ancêtres 
+                <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
+</a>
+</div>
+<div class="relative h-[600px] order-1 md:order-2">
+<div class="absolute inset-0 rounded-xl overflow-hidden shadow-2xl">
+<div class="w-full h-full bg-cover bg-center" data-alt="Close up portrait of an elder from the village" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_IIDGOxvu8_hAxMe0svrVzyTwiDyOsLnzY7FcDskF770qpoMO1sheQ6RVmm34YDWpSsGeTadDg07DyQMKIfqs_IvgEJPtC1rbteuq_ZpQ_gpL9f3fTRlskaKZCgl3-AHYsHzkbiH2HIWssx3TCTD1bGQfN1I5kirRFhuyMXLTAq4J07aBfDpc6cdQvNIdJ_ywHPeigdl10xn25omK0XyhKhwTtibCjtTYkzgp36fcMpLWmMAdcKCMgXnpB_uYEZ1OpuMbO663rZXx');">
+</div>
+</div>
+<div class="absolute -bottom-6 -left-6 w-48 h-48 bg-ocre rounded-lg p-6 flex flex-col justify-end hidden md:flex">
+<span class="text-4xl font-serif text-white italic">1892</span>
+<span class="text-white/80 text-sm uppercase tracking-wider">Date de fondation présumée</span>
+</div>
+</div>
+</section>
+<!-- 3. Geography & Map -->
+<section class="py-24 bg-primary text-white overflow-hidden" id="geographie">
+<div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-3 gap-12 items-center">
+<div class="lg:col-span-1 space-y-6">
+<h2 class="text-4xl font-serif italic">Le Cœur du Gbêkê</h2>
+<p class="text-white/70 leading-relaxed">Situé au carrefour des routes ancestrales de la région de Gbêkê, Lolobo jouit d'une position stratégique au centre de la Côte d'Ivoire. Un écrin de verdure où la savane rencontre la forêt.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 bg-white/10 p-4 rounded-lg">
+<span class="material-symbols-outlined text-ocre">location_on</span>
+<div>
+<p class="font-bold">Localisation</p>
+<p class="text-sm text-white/60">Région du Gbêkê, District de Bouaké</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-white/10 p-4 rounded-lg">
+<span class="material-symbols-outlined text-ocre">landscape</span>
+<div>
+<p class="font-bold">Altitude</p>
+<p class="text-sm text-white/60">312m au-dessus du niveau de la mer</p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-2 relative h-[500px] w-full bg-background-dark/30 rounded-3xl border border-white/10 overflow-hidden shadow-inner group">
+<div class="absolute inset-0 bg-cover bg-center opacity-80 group-hover:scale-105 transition-transform duration-1000" data-alt="Stylized geographical map of the Gbêkê region" data-location="Lolobo, Cote d'Ivoire" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBFmYx-l-N_Ku4Rc9tYXdpmsTLaeeoJofPESRT2uERA5I6Lw59RMnA2YxuBOq_5U4gU7zYT9EvDI58iZOrhyl2kERH7gm2lXaO-nLP2WhANKMcz7yLZgHxlua5jZVfXNyM5DhK91Wi2vEkLuShmcCHcGW2MWJ1J-CPJ7_oLL2FH7eoZ8f2E6zA7FQq32OJuy7_-ga9QHCM-lwVZvJE1JBbeiOajlSTMU-zzy1O8KMunhVv6zbelBGMVFY2hdGOxzYUrQglZHVRiJ_m');">
+</div>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="absolute -inset-4 bg-ocre/30 rounded-full animate-ping"></div>
+<div class="relative size-6 bg-ocre rounded-full border-4 border-white"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Culture & Traditions (Masonry style) -->
+<section class="py-24 px-6 md:px-24" id="culture">
+<div class="max-w-4xl mx-auto text-center mb-16 space-y-4">
+<h2 class="text-4xl md:text-6xl font-serif">Vibrante Culture</h2>
+<p class="text-slate-500 dark:text-slate-400 text-lg">De la danse Goli aux récoltes d'ignames, la vie à Lolobo est un festival permanent de couleurs et de rythmes.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4 auto-rows-[250px] md:auto-rows-[300px]">
+<div class="col-span-2 row-span-2 relative overflow-hidden rounded-2xl group">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Traditional dance performance during a village festival" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBV_4Zwo8zNI4_ccnMmCskMPmeEeZrV7R5yaGw59bDxZMrG1VNjIFEH9-6wHCEoDGdQmO9WG0q6YROHSD6Yf1wiWU_3QO3i46ISsayL-YYgz-R-YwVNSNV9ON0xe4n32kWrXp6jJdx5_EzkeqN-l5ZT8GD-5a60wUG0PEoNiLbthA-UjL5U0dEciBOnDfT_Lws6FVDj7_xVdBsglQK8kbfKMVLt5a6xpru-pWk7uAJigc48UUXR77aYHJviEhE4yujT5aWsrIexyi7c');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex flex-col justify-end p-6">
+<h3 class="text-white text-xl font-bold">Danse Goli</h3>
+<p class="text-white/80 text-sm">Le rythme sacré des masques Baoulé</p>
+</div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Close up of traditional woven textiles" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCxplJyaCJAHTVpmTuaNKRzauhVoc8z2rXnv66g29iVb759hjhvAXY9qbl_FjUvDm_S38lD286cRElRo5GziYoDj9QUfzwf-4vdWaeAKmv2fE-X64KExjPE64_lZGZbMnrvAkvSc4cXVfQB_48Uxh5dZNhSnZ7lH2xJIwNMGiN8pjTsJjRJ4nCDuosbokoUa5-FrmvsdfxbK_ABTJ7-lRODqHUM9AO_qSz4kZXtIeF6q4aF6EfmFL8B7YIMRaBi2MVvX3DXm-MiTJMo');"></div>
+</div>
+<div class="relative overflow-hidden rounded-2xl group">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Freshly harvested yams in a basket" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC5cCgOiBmAehwLaLUmpkFIWVtkY6AuoVo-zaAf-fsl9NYOaLTzal3gmZab-PWy7F7Eh1M6Au2591kry-58vtbBBhxVRvVjEUyUY7ZWFl_VtUWDsknBYezKXHYBiy2xlCN9AbLZW8LorNHiwxiQ3t-4HV-vIyhf_C-vSPya_sXWnPtTd2SdchtPQlo8CCWoud2ziNwYPzo4pV6xhEYYmtcUXdDOTIWGTtgNudhntr61exicyayikxL-GqBZplu4_RDh4TQLL3r0p5PL');"></div>
+</div>
+<div class="col-span-2 relative overflow-hidden rounded-2xl group">
+<div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition-transform duration-700" data-alt="Children playing in the village square" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAvkPtN64O-v5MbG5bSg5FZyiPe6agXN1d3RF-fU8xNfidhJu-vWzZB4c5qp5eOFWXBQ_aY5HXUT5UFa6gTx_6CdIt2MvossQIwlE8DVKhbbbjdTOrUJ4h21kx0uqLQjcHjYoYnEiXS9KaPqkDga-f9gVqI7M853ntuJpCTSXnqgXFdD8OpanoY_dus3UzOiVsAAs8ChMNqZyrVmHZOgFknCWt_7O_aQLrwQ77FrjXdkySCr0-FEXAoX2BbV3QpFFtn9UQCcV2qvDz_');"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end p-6">
+<h3 class="text-white text-xl font-bold">La Vie au Village</h3>
+<p class="text-white/80 text-sm">Sourires et transmission intergénérationnelle</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Horizontal Scrolling Gallery -->
+<section class="py-24 bg-background-light dark:bg-background-dark/50 overflow-hidden">
+<div class="flex items-center justify-between px-6 md:px-24 mb-12">
+<h2 class="text-3xl font-serif">Instants Capturés</h2>
+<div class="flex gap-4">
+<button class="size-12 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="size-12 rounded-full border border-primary/20 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</div>
+<div class="flex gap-6 overflow-x-auto no-scrollbar px-6 md:px-24 pb-12">
+<div class="min-w-[300px] md:min-w-[500px] h-[350px] rounded-2xl overflow-hidden shadow-lg flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Golden hour landscape of the savannah" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAEHs2_UkE-PeN8pPlKvj0vLmITLUvkIZ-FWYYG1DkYb-7aLmbUpV8VDg72lt_pL_fVlLJ3lPoHXyU4sGZJcY81de6xZl2QePPSHyrsgsFC_Gk2xWmRPDAIZvxzAc_vXcwCvPTR5rIB592s8wh4ziRygbzznJQzelj7RhAJq29ufpt0O8eAidvpsjaX8WDU3dBb-Kiz8yrmnSL48Lu_opB_a4OHA9_q-y0cSxX-VDQRAE8_NM2xbM4U-weclP0T5Hchk7ueeiHVH8KH');"></div>
+</div>
+<div class="min-w-[300px] md:min-w-[500px] h-[350px] rounded-2xl overflow-hidden shadow-lg flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Traditional architecture of a village house" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAYZfo0MGwNEa7hDPFcJlbCHCU3TxIsiA2PB0DQU0WPqV86gT40exyMPx8WpTt6UUuVHdolWWLm3EbH5oeJa1VcCJrHX4w0oMQBPI9BU6TeIhee3xMQKnjrxLmuw4R1gXWeBDholwP0YFj1eEZRQJe3AtYAw83fhEiigu55V7mnDE2Okoh5SNxn4sVqeB1cvR_azqN3_XpUyfRUg-WU7lMqZUz9q6y_7fVYVOhmTbZBkDOnNZMGHNOM_s5WmMQbMAskGmI5_nFqZGCT');"></div>
+</div>
+<div class="min-w-[300px] md:min-w-[500px] h-[350px] rounded-2xl overflow-hidden shadow-lg flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Beautiful African sunset with acacia trees" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCJBOBu9HckkdN80r7KhRfq5jhrYOWnjzEpSXVxWzNaCVwZLNwRitUykjl_M19odqpLB_MTMNU9aeZkvjRLmbDpWfmV1ppICf9uUWtk4tfw83SoBzqJhiHbckyJJtqZ_BhuOGaqNCtHXLythJE4XK6ygCV18ZeqL6HaoSy9XNEy_Kc73fADwG6UpPOoJdtdziqE1rDmztVdZX9-EtAw6FD3B66rpp_3uZ03BQ30aOtPzalqj_er60q7qv3NOohugz42d8LkwQNQ2EQR');"></div>
+</div>
+<div class="min-w-[300px] md:min-w-[500px] h-[350px] rounded-2xl overflow-hidden shadow-lg flex-shrink-0">
+<div class="w-full h-full bg-cover bg-center" data-alt="Local artisans working on traditional crafts" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCgVYt6l3cj-CLwhJv5iBd4CRwdJbZFdsC02R9UGdXv9f56W75GCondswehtGpbuhIsG4SVdl9N57Jzriy_hf0xiZq6MKIVqO7FENhn_UqXMT6XDHG94KiTqkD-J4kTarPZ_UM7EyShtjNTVsDi4vXJ7Degk7c_FdejDww_FmDTUhWhjIgG37rGRNLuye5wC56_Mc0AkK_DO8q-k7lrtCDWBSLrCUyljkrvszPtfd5179-8gFkusXqxeHF6XaII4RA1yV28D2XvHT_Z');"></div>
+</div>
+</div>
+</section>
+<!-- 6. Modern Development -->
+<section class="py-24 px-6 md:px-24" id="projets">
+<div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+<div class="max-w-2xl space-y-4">
+<span class="text-ocre font-bold tracking-widest uppercase text-sm">Avenir &amp; Progrès</span>
+<h2 class="text-4xl md:text-5xl font-serif">Construire demain ensemble</h2>
+<p class="text-slate-500 dark:text-slate-400">Lolobo se modernise tout en préservant son héritage. Découvrez nos projets d'infrastructure pour la communauté.</p>
+</div>
+<button class="bg-primary/10 text-primary hover:bg-primary hover:text-white px-8 py-3 rounded-full font-bold transition-all">Soutenir un projet</button>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<div class="bg-white dark:bg-background-dark/80 p-8 rounded-3xl border border-primary/5 hover:border-primary/20 transition-all group">
+<div class="size-14 bg-primary/10 rounded-2xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">water_drop</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Accès à l'Eau</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">Extension du réseau de pompes hydrauliques villageoises pour garantir l'eau potable à chaque foyer.</p>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-primary w-[75%] h-full"></div>
+</div>
+<p class="mt-2 text-xs font-bold text-primary">75% Complété</p>
+</div>
+<div class="bg-white dark:bg-background-dark/80 p-8 rounded-3xl border border-primary/5 hover:border-primary/20 transition-all group">
+<div class="size-14 bg-ocre/10 rounded-2xl flex items-center justify-center text-ocre mb-6 group-hover:bg-ocre group-hover:text-white transition-colors">
+<span class="material-symbols-outlined">school</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Éducation Primaire</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">Rénovation de l'école du village et création d'une bibliothèque communautaire numérique.</p>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-ocre w-[40%] h-full"></div>
+</div>
+<p class="mt-2 text-xs font-bold text-ocre">40% Complété</p>
+</div>
+<div class="bg-white dark:bg-background-dark/80 p-8 rounded-3xl border border-primary/5 hover:border-primary/20 transition-all group">
+<div class="size-14 bg-sand/20 rounded-2xl flex items-center justify-center text-slate-700 dark:text-sand mb-6 group-hover:bg-slate-700 dark:group-hover:bg-sand group-hover:text-white dark:group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined">solar_power</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Énergie Solaire</h3>
+<p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed mb-6">Installation de lampadaires solaires pour sécuriser les espaces publics et prolonger la vie sociale.</p>
+<div class="w-full bg-slate-100 dark:bg-slate-800 h-2 rounded-full overflow-hidden">
+<div class="bg-slate-400 w-[20%] h-full"></div>
+</div>
+<p class="mt-2 text-xs font-bold text-slate-500">En étude</p>
+</div>
+</div>
+</section>
+<!-- 7. 'Visiter Lolobo' CTA -->
+<section class="py-24 px-6">
+<div class="max-w-7xl mx-auto relative rounded-[3rem] overflow-hidden bg-primary p-12 md:p-24 text-center">
+<div class="absolute inset-0 opacity-20 bg-cover bg-center mix-blend-overlay" data-alt="Distant silhouette of village houses at dawn" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBWlyOPPS1KWSKPD-UXIoFS4mdgoAwOmkHspKgnJtWKuYCb5UkiOSsbVkQTec-_WMI3u9evfA5-DzstYqOmZNfUnY2xbzKHl7yE_RSISgn7ob0XHCJZjeg_glqvz_DuX65kVrefjtxboC3p7mhT6r7JcpJjaNReje9V-aIG323dTHsX9VwEDVaR2seTPPWZS2qIefDeUfZWuQNo0V8A0PcKzTbb9Ofj85KDCCyVo_6oN3Bj97Uf8UC0pces5w6rjQ031f6H8_6og33Q');"></div>
+<div class="relative z-10 space-y-8 max-w-2xl mx-auto">
+<h2 class="text-4xl md:text-6xl font-serif text-white italic">L'aventure commence ici</h2>
+<p class="text-white/80 text-lg md:text-xl">Venez vivre l'authenticité Baoulé. Lolobo vous ouvre ses portes pour un séjour inoubliable au cœur des traditions ivoiriennes.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="w-full sm:w-auto bg-ocre text-white px-12 py-5 rounded-full font-bold text-lg hover:bg-ocre/90 transition-all transform hover:-translate-y-1 shadow-xl">Préparer mon séjour</button>
+<button class="w-full sm:w-auto bg-white/10 text-white border border-white/20 px-12 py-5 rounded-full font-bold text-lg backdrop-blur-md hover:bg-white/20 transition-all">Nous contacter</button>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Minimalist Dark Footer -->
+<footer class="bg-background-dark text-slate-400 py-16 px-6 md:px-24 border-t border-white/5">
+<div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-12">
+<div class="col-span-1 md:col-span-2 space-y-6">
+<div class="flex items-center gap-3 text-white">
+<div class="size-6">
+<svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path clip-rule="evenodd" d="M47.2426 24L24 47.2426L0.757355 24L24 0.757355L47.2426 24ZM12.2426 21H35.7574L24 9.24264L12.2426 21Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-xl font-bold uppercase tracking-widest">Lolobo</h2>
+</div>
+<p class="max-w-sm text-sm leading-relaxed">Le site officiel du village de Lolobo. Un projet communautaire pour la préservation de notre culture et le développement de notre terre.</p>
+<div class="flex gap-4">
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#"><span class="material-symbols-outlined text-sm">social_leaderboard</span></a>
+<a class="size-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary hover:text-white transition-colors" href="#"><span class="material-symbols-outlined text-sm">photo_camera</span></a>
+</div>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-bold text-sm uppercase tracking-widest">Navigation</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Notre Histoire</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Géographie &amp; Accès</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Culture &amp; Rituels</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Projets de Village</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-bold text-sm uppercase tracking-widest">Légal</h4>
+<ul class="space-y-2 text-sm">
+<li><a class="hover:text-primary transition-colors" href="#">Mentions Légales</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Politique de Confidentialité</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Droits d'Auteur</a></li>
+</ul>
+</div>
+</div>
+<div class="max-w-7xl mx-auto mt-16 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs">
+<p>© 2024 Lolobo – Tous droits réservés.</p>
+<p class="italic">"La force du baobab est dans ses racines."</p>
+</div>
+</footer>
+</body></html>
