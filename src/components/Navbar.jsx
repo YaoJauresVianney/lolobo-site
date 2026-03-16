@@ -105,7 +105,7 @@ function Navbar() {
               : "text-white/80 hover:text-white"
           }`}
         >
-          Histoire
+          La sous-préfecture
         </a>
         <a
           href="#geographie"

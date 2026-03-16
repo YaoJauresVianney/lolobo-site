@@ -26,10 +26,19 @@ function Geography() {
           </div>
         </div>
         <div className="lg:col-span-2 relative h-[500px] w-full bg-background-dark/30 rounded-3xl border border-white/10 overflow-hidden shadow-inner group">
-          <div className="absolute inset-0 bg-cover bg-center opacity-80 group-hover:scale-105 transition-transform duration-1000" data-alt="Stylized geographical map of the Gbêkê region" data-location="Lolobo, Cote d'Ivoire" style={{backgroundImage: "url('https://lh3.googleusercontent.com/aida-public/AB6AXuCBFmYx-l-N_Ku4Rc9tYXdpmsTLaeeoJofPESRT2uERA5I6Lw59RMnA2YxuBOq_5U4gU7zYT9EvDI58iZOrhyl2kERH7gm2lXaO-nLP2WhANKMcz7yLZgHxlua5jZVfXNyM5DhK91Wi2vEkLuShmcCHcGW2MWJ1J-CPJ7_oLL2FH7eoZ8f2E6zA7FQq32OJuy7_-ga9QHCM-lwVZvJE1JBbeiOajlSTMU-zzy1O8KMunhVv6zbelBGMVFY2hdGOxzYUrQglZHVRiJ_m')"}}>
-          </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent"></div>
-          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d63296.5!2d-5.3852546447020755!3d7.737793243863613!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zN8KwNDQnMTYuMSJOIDXCsDIzJzA2LjkiVw!5e0!3m2!1sfr!2sci!4v1234567890"
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            allowFullScreen=""
+            loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
+            className="opacity-80 group-hover:scale-105 transition-transform duration-1000"
+            title="Localisation de Lolobo"
+          />
+          <div className="absolute inset-0 bg-gradient-to-t from-primary/80 to-transparent pointer-events-none"></div>
+          <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
             <div className="relative">
               <div className="absolute -inset-4 bg-ocre/30 rounded-full animate-ping"></div>
               <div className="relative size-6 bg-ocre rounded-full border-4 border-white"></div>
